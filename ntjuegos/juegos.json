@@ -28,14 +28,14 @@
       "nombre": "El Colmadón",
       "paquete": "com.elcolmadon.juego",
       "version": 102,
-      "version_texto": "Versión 1.3",
+      "version_texto": "Versión 1.4",
       "tamano": "86 MB",
       "estado": "listo",
-      "novedades": "¡Los clientes hablan con su propia voz! Cada uno pide con su voz, producto por producto, bien dominicano. Y el juego se actualiza solo al abrirlo, con la rayita abajo.",
+      "novedades": "Los clientes aguantan 2 minutos y, mientras esperan, vocean con su voz: «¡Colmadero, dale más rápido!», «¡Despacha!», «¡Atiende, que ando de prisa!». Y hablan con su propia voz, bien dominicano.",
       "imagen": "img/elcolmadon.jpg",
       "descripcion": "Maneja tu propio colmado de barrio: despacha a la clientela, anota el fiao en la libreta, da la ñapa, aguanta los apagones con el inversor y la planta, manda deliverys en motor y crece hasta ser el colmadón del barrio.",
       "apk": "https://github.com/rdayntgames/rdayntgames.github.io/releases/download/juegos/ElColmadon-1.2.apk",
-      "web": "jugar/el-colmadon/?v=103",
+      "web": "jugar/el-colmadon/?v=104",
       "parches": [
         {
           "version": 103,
@@ -44,6 +44,14 @@
           "bytes": 63126460,
           "sha256": "c08ead6cfa76bc3e5f0bf5b2fc9381540cc111b0f1c47b5d3a2bdd1cf4e69ca9",
           "novedades": "¡Los clientes hablan con su propia voz! Cada uno pide con su voz, producto por producto, bien dominicano."
+        },
+        {
+          "version": 104,
+          "base": 102,
+          "url": "https://github.com/rdayntgames/rdayntgames.github.io/releases/download/juegos/ElColmadon-parche-104.pck",
+          "bytes": 2763196,
+          "sha256": "892a5713b3b3c74333ecf9b9c18b826f5ffb8acce3ce86f4c2fb6765d3fe9ecc",
+          "novedades": "Los clientes aguantan 2 minutos y, mientras esperan, vocean: «¡Colmadero, dale más rápido!»."
         }
       ],
       "trailer": "videos/el-colmadon-trailer.mp4?v=1",
