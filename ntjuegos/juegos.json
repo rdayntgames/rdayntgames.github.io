@@ -28,15 +28,24 @@
       "nombre": "El Colmadón",
       "paquete": "com.elcolmadon.juego",
       "version": 102,
-      "version_texto": "Versión 1.2",
+      "version_texto": "Versión 1.3",
       "tamano": "86 MB",
       "estado": "listo",
-      "novedades": "Ahora el juego se actualiza solo, como todos los juegos: al abrirlo con internet baja lo nuevo ahí mismo, con la rayita abajo, y te dice cuando está al día.",
+      "novedades": "¡Los clientes hablan con su propia voz! Cada uno pide con su voz, producto por producto, bien dominicano. Y el juego se actualiza solo al abrirlo, con la rayita abajo.",
       "imagen": "img/elcolmadon.jpg",
       "descripcion": "Maneja tu propio colmado de barrio: despacha a la clientela, anota el fiao en la libreta, da la ñapa, aguanta los apagones con el inversor y la planta, manda deliverys en motor y crece hasta ser el colmadón del barrio.",
       "apk": "https://github.com/rdayntgames/rdayntgames.github.io/releases/download/juegos/ElColmadon-1.2.apk",
-      "web": "jugar/el-colmadon/?v=101",
-      "parches": [],
+      "web": "jugar/el-colmadon/?v=103",
+      "parches": [
+        {
+          "version": 103,
+          "base": 102,
+          "url": "https://github.com/rdayntgames/rdayntgames.github.io/releases/download/juegos/ElColmadon-parche-103.pck",
+          "bytes": 63126460,
+          "sha256": "c08ead6cfa76bc3e5f0bf5b2fc9381540cc111b0f1c47b5d3a2bdd1cf4e69ca9",
+          "novedades": "¡Los clientes hablan con su propia voz! Cada uno pide con su voz, producto por producto, bien dominicano."
+        }
+      ],
       "trailer": "videos/el-colmadon-trailer.mp4?v=1",
       "trailer_vertical": "videos/el-colmadon-trailer-vertical.mp4?v=1",
       "trailer_portada": "videos/el-colmadon-trailer.jpg?v=1",
